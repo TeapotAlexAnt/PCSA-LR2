@@ -1,0 +1,22 @@
+# C / C++ скомпилированные файлы
+*.exe
+*.obj
+*.o
+*.out
+*.dll
+*.txt
+*.plt
+
+# Python кэш и виртуальное окружение
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Jupyter Notebook чекпоинты
+.ipynb_checkpoints/
+
+# Системные и IDE файлы
+.vscode/
+.idea/
+Thumbs.db
